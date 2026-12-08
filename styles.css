@@ -4,31 +4,12 @@ body {
     margin: 20px;
 }
 
-form {
-    margin-bottom: 20px;
-}
-
 form div {
     margin-bottom: 10px;
 }
 
-label {
-    display: inline-block;
-    width: 100px;
-}
-
-input[type="text"],
-input[type="password"] {
-    padding: 5px;
-    width: 200px;
-}
-
-button {
+#existing-user-btn {
+    margin-top: 20px;
     padding: 5px 15px;
     cursor: pointer;
-}
-
-#message {
-    color: green;
-    font-weight: bold;
 }

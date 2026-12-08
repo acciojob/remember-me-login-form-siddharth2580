@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>Login Form</h1>
+    <h1 id="heading">Login Form</h1>
 
     <form id="login-form">
         <div>
@@ -19,14 +19,15 @@
             <input type="password" id="password" name="password">
         </div>
         <div>
-            <label for="checkbox">Remember Me</label>
             <input type="checkbox" id="checkbox" name="checkbox">
+            <label for="checkbox">Remember Me</label>
         </div>
         
         <button type="submit" id="submit-btn">Submit</button>
     </form>
 
-    <p id="message"></p>
+    <!-- Naya button jo session storage hone par dikhega -->
+    <button id="existing-user-btn" style="display: none;">Login as existing user</button>
 
     <script type="text/javascript" src="./script.js"></script>
 </body>
